@@ -1,0 +1,365 @@
+Arquivo de entrada: A50k
+Algoritmo: InsertionSort
+Tempo (s): 2.38182
+Memória estimada (bytes): 200000
+-------------------------------
+Arquivo de entrada: C50k
+Algoritmo: InsertionSort
+Tempo (s): 0.0002638
+Memória estimada (bytes): 200000
+-------------------------------
+Arquivo de entrada: D50k
+Algoritmo: InsertionSort
+Tempo (s): 4.72688
+Memória estimada (bytes): 200000
+-------------------------------
+Arquivo de entrada: D50k
+Algoritmo: selectionSort
+Tempo (s): 4.63844
+Memória estimada (bytes): 200000
+-------------------------------
+Arquivo de entrada: C50k
+Algoritmo: selectionSort
+Tempo (s): 4.61233
+Memória estimada (bytes): 200000
+-------------------------------
+Arquivo de entrada: A50k
+Algoritmo: selectionSort
+Tempo (s): 4.62966
+Memória estimada (bytes): 200000
+-------------------------------
+Arquivo de entrada: A50k
+Algoritmo: bubbleSort
+Tempo (s): 8.87618
+Memória estimada (bytes): 200000
+-------------------------------
+Arquivo de entrada: C50k
+Algoritmo: bubbleSort
+Tempo (s): 3.34194
+Memória estimada (bytes): 200000
+-------------------------------
+Arquivo de entrada: D50k
+Algoritmo: bubbleSort
+Tempo (s): 9.2894
+Memória estimada (bytes): 200000
+-------------------------------
+Arquivo de entrada: D50k
+Algoritmo: BlockSort
+Tempo (s): 0.0494401
+Memória estimada (bytes): 401800
+-------------------------------
+Arquivo de entrada: C50k
+Algoritmo: BlockSort
+Tempo (s): 0.0247645
+Memória estimada (bytes): 401800
+-------------------------------
+Arquivo de entrada: A50k
+Algoritmo: BlockSort
+Tempo (s): 0.0590333
+Memória estimada (bytes): 401800
+-------------------------------
+Arquivo de entrada: A250k
+Algoritmo: InsertionSort
+Tempo (s): 58.139
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: D250k
+Algoritmo: InsertionSort
+Tempo (s): 116.265
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: C250k
+Algoritmo: InsertionSort
+Tempo (s): 0.0015182
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: C250k
+Algoritmo: selectionSort
+Tempo (s): 115.187
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: D250k
+Algoritmo: selectionSort
+Tempo (s): 114.306
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: A250k
+Algoritmo: selectionSort
+Tempo (s): 115.591
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: A250k
+Algoritmo: bubbleSort
+Tempo (s): 235.705
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: D250k
+Algoritmo: bubbleSort
+Tempo (s): 228.827
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: C250k
+Algoritmo: bubbleSort
+Tempo (s): 83.2819
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: C250k
+Algoritmo: BlockSort
+Tempo (s): 0.282902
+Memória estimada (bytes): 2004004
+-------------------------------
+Arquivo de entrada: A250k
+Algoritmo: BlockSort
+Tempo (s): 0.678114
+Memória estimada (bytes): 2004004
+-------------------------------
+Arquivo de entrada: D250k
+Algoritmo: BlockSort
+Tempo (s): 0.545341
+Memória estimada (bytes): 2004004
+-------------------------------
+Arquivo de entrada: C500k
+Algoritmo: InsertionSort
+Tempo (s): 0.0032971
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: D500k
+Algoritmo: InsertionSort
+Tempo (s): 475.096
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: A500k
+Algoritmo: InsertionSort
+Tempo (s): 230.408
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: C500k
+Algoritmo: selectionSort
+Tempo (s): 471.014
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: D500k
+Algoritmo: selectionSort
+Tempo (s): 459.258
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: A500k
+Algoritmo: selectionSort
+Tempo (s): 462.488
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: C500k
+Algoritmo: bubbleSort
+Tempo (s): 335.702
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: D500k
+Algoritmo: bubblesort
+Tempo (s): Não completou 
+Memória estimada (bytes): Não completou 
+-------------------------------
+Arquivo de entrada: A500k
+Algoritmo: bubblesort
+Tempo (s): Não completou 
+Memória estimada (bytes): Não completou 
+-------------------------------
+Arquivo de entrada: C500k
+Algoritmo: BlockSort
+Tempo (s): 0.822215
+Memória estimada (bytes): 4005664
+-------------------------------
+Arquivo de entrada: D500k
+Algoritmo: BlockSort
+Tempo (s): 1.59292
+Memória estimada (bytes): 4005664
+-------------------------------
+Arquivo de entrada: A500k
+Algoritmo: BlockSort
+Tempo (s): 1.94381
+Memória estimada (bytes): 4005664
+-------------------------------
+Arquivo de entrada: C1m
+Algoritmo: InsertionSort
+Tempo (s): 0.0056204
+Memória estimada (bytes): 4000000
+-------------------------------
+Arquivo de entrada: D1m
+Algoritmo: insertionsort
+Tempo (s): Não completou 
+Memória estimada (bytes): Não completou 
+-------------------------------
+Arquivo de entrada: A1m
+Algoritmo: insertionsort
+Tempo (s): Não completou 
+Memória estimada (bytes): Não completou 
+-------------------------------
+Arquivo de entrada: C1m
+Algoritmo: selectionsort
+Tempo (s): Não completou 
+Memória estimada (bytes): Não completou 
+-------------------------------
+Arquivo de entrada: D1m
+Algoritmo: selectionsort
+Tempo (s): Não completou 
+Memória estimada (bytes): Não completou 
+-------------------------------
+Arquivo de entrada: A1m
+Algoritmo: selectionsort
+Tempo (s): Não completou 
+Memória estimada (bytes): Não completou 
+-------------------------------
+Arquivo de entrada: C1m
+Algoritmo: bubblesort
+Tempo (s): Não completou 
+Memória estimada (bytes): Não completou 
+-------------------------------
+Arquivo de entrada: D1m
+Algoritmo: bubblesort
+Tempo (s): Não completou 
+Memória estimada (bytes): Não completou 
+-------------------------------
+Arquivo de entrada: A1m
+Algoritmo: bubblesort
+Tempo (s): Não completou 
+Memória estimada (bytes): Não completou 
+-------------------------------
+Arquivo de entrada: C1m
+Algoritmo: BlockSort
+Tempo (s): 2.39827
+Memória estimada (bytes): 8008004
+-------------------------------
+Arquivo de entrada: D1m
+Algoritmo: BlockSort
+Tempo (s): 4.50015
+Memória estimada (bytes): 8008004
+-------------------------------
+Arquivo de entrada: A1m
+Algoritmo: BlockSort
+Tempo (s): 5.52015
+Memória estimada (bytes): 8008004
+-------------------------------
+Arquivo de entrada: C250k
+Algoritmo: InsertionSort
+Tempo (s): 0.0028987
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: D250k
+Algoritmo: InsertionSort
+Tempo (s): 252.241
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: A250k
+Algoritmo: InsertionSort
+Tempo (s): 126.841
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: C250k
+Algoritmo: selectionSort
+Tempo (s): 250.847
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: D250k
+Algoritmo: selectionSort
+Tempo (s): 240.642
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: A250k
+Algoritmo: selectionSort
+Tempo (s): 238.273
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: C250k
+Algoritmo: bubbleSort
+Tempo (s): 186.944
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: D250k
+Algoritmo: bubbleSort
+Tempo (s): 521.985
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: A250k
+Algoritmo: bubbleSort
+Tempo (s): 410.655
+Memória estimada (bytes): 1000000
+-------------------------------
+Arquivo de entrada: C250k
+Algoritmo: BlockSort
+Tempo (s): 0.530022
+Memória estimada (bytes): 2004004
+-------------------------------
+Arquivo de entrada: D250k
+Algoritmo: BlockSort
+Tempo (s): 1.07153
+Memória estimada (bytes): 2004004
+-------------------------------
+Arquivo de entrada: A250k
+Algoritmo: BlockSort
+Tempo (s): 1.60201
+Memória estimada (bytes): 2004004
+-------------------------------
+Arquivo de entrada: C500k
+Algoritmo: InsertionSort
+Tempo (s): 0.0060691
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: D500k
+Algoritmo: InsertionSort
+Tempo (s): 1008.5
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: A500k
+Algoritmo: InsertionSort
+Tempo (s): 504.074
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: C500k
+Algoritmo: selectionSort
+Tempo (s): 999.516
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: D500k
+Algoritmo: selectionSort
+Tempo (s): 966.282
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: A500k
+Algoritmo: selectionSort
+Tempo (s): 1006.42
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: C500k
+Algoritmo: bubbleSort
+Tempo (s): 737.845
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: D500k
+Algoritmo: bubbleSort
+Tempo (s): 2081.4
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: A500k
+Algoritmo: bubbleSort
+Tempo (s): 1635.92
+Memória estimada (bytes): 2000000
+-------------------------------
+Arquivo de entrada: C500k
+Algoritmo: BlockSort
+Tempo (s): 1.79334
+Memória estimada (bytes): 4005664
+-------------------------------
+Arquivo de entrada: D500k
+Algoritmo: BlockSort
+Tempo (s): 3.06843
+Memória estimada (bytes): 4005664
+-------------------------------
+Arquivo de entrada: A500k
+Algoritmo: BlockSort
+Tempo (s): 4.01615
+Memória estimada (bytes): 4005664
+-------------------------------
+Arquivo de entrada: dados\Testes\C50k
+Algoritmo: InsertionSort
+Tempo (s): 0.0005195
+Memória estimada (bytes): 200000
+-------------------------------
